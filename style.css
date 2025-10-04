@@ -1,0 +1,87 @@
+body {
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(135deg, #ffffff, #000000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+h1 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  outline: none;
+}
+
+button, .upload-label {
+  background-color: #352c2c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .upload-label:hover {
+  background-color: #000000;
+}
+
+#qrContainer {
+  margin: 20px 0;
+}
+
+#decodedResult {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #000000;
+  word-break: break-word;
+}
+
+/* تصميم النسخ */
+.result-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+#copyBtn {
+  background-color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+#copyBtn:hover {
+  background-color: #000000;
+  color: white;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Convert link to QR and vice versa </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>QR</h1>
+
+    <div class="box">
+      <input type="text" id="linkInput" placeholder="Write Or Paste The Link Here....." />
+      <button id="generateBtn">Create QR</button>
+    </div>
+
+    <div id="qrContainer"></div>
+    <button id="downloadBtn" style="display:none;">💾 Loading QR</button>
+
+    <hr>
+
+    <div class="box">
+      <label for="fileInput" class="upload-label">
+        ⬆ Upload Image
+      </label>
+      <input type="file" id="fileInput" accept="image/*" hidden />
+    </div>
+
+    <div id="decodedResult" class="result-box">
+      <span id="decodedText"></span>
+      <button id="copyBtn" title="Copy link" style="display:none;">📋</button>
+    </div>
+  </div>
+
+  <script src="qrcode.min.js"></script>
+  <script src="jsQR.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
